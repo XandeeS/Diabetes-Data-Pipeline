@@ -13,7 +13,7 @@ Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/dataset
 - Orchestrate services with Docker Compose
 
 ## Progress
-- [ ] Repository setup
+- [x] Repository setup
 - [ ] Data cleaning script
 - [ ] Docker + database setup
 - [ ] Data ingestion
