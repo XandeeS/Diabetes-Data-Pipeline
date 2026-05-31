@@ -1,7 +1,5 @@
 # Data Engineering Final Project
 
-Final project for the Fundamentals in Data Engineering course.
-
 ## Dataset
 **Pima Indians Diabetes** — cleaning and ingestion of a dirty version of the dataset.
 
