@@ -15,5 +15,5 @@ Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/dataset
 ## Progress
 - [x] Repository setup
 - [x] Data cleaning script
-- [x] Docker + database setup
-- [x] Data ingestion
+- [] Docker + database setup
+- [] Data ingestion
