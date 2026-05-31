@@ -14,4 +14,4 @@ Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/dataset
 - [x] Repository setup
 - [x] Data cleaning script
 - [x] Docker + database setup
-- [] Data ingestion
+- [x] Data ingestion
