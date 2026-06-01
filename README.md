@@ -1,7 +1,5 @@
 # Data Engineering Final Project
 
-Final project for the Fundamentals in Data Engineering course.
-
 ## Dataset
 **Pima Indians Diabetes** — cleaning and ingestion of a dirty version of the dataset.
 
@@ -15,5 +13,5 @@ Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/dataset
 ## Progress
 - [x] Repository setup
 - [x] Data cleaning script
-- [] Docker + database setup
-- [] Data ingestion
+- [x] Docker + database setup
+- [x] Data ingestion
