@@ -15,3 +15,4 @@ Source: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/dataset
 - [x] Data cleaning script
 - [x] Docker + database setup
 - [x] Data ingestion
+- [x] EDA
