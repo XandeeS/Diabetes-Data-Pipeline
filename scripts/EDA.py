@@ -45,7 +45,7 @@ print(df.isnull().sum())
 print()
 
 # ============================================================
-# 4. HANDLE NULLS (Data Scientist work)
+# 4. HANDLE NULLS 
 # ============================================================
 numeric_cols = ['Pregnancies', 'Glucose', 'Blood Pressure', 'Skin Thickness',
                 'Insulin', 'Body Mass Index', 'Diabetes Pedigree Function', 'Age']
